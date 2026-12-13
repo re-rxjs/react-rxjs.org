@@ -131,6 +131,11 @@ function Home() {
             </div>
           </section>
         )}
+        <p style={{ textAlign: "center", padding: "0 1rem 2rem", margin: 0 }}>
+          Also by the authors of React-RxJS:{" "}
+          <a href="https://sorpri.com">Sorpri</a>, a store of personalised
+          gifts printed to order.
+        </p>
       </main>
     </Layout>
   )
